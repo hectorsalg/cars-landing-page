@@ -1,0 +1,113 @@
+@use 'variables';
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(variables.$surface-light, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e5e5e5;
+
+    &__container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0.5rem 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: variables.$text-main;
+
+        img {
+            width: 100%;
+            height: 68px;
+        }
+    }
+
+    &__nav {
+        display: flex;
+        gap: 2rem;
+
+        @include variables.mobile {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: variables.$surface-light;
+                flex-direction: column;
+                padding: 1.5rem;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+                border-bottom: 1px solid #e5e5e5;
+
+                &--is-active {
+                    display: flex;
+                    animation: slideDown 0.3s ease forwards;
+                }
+        
+                a {
+                    font-size: 1.125rem;
+                    padding: 0.5rem 0;
+                    border-bottom: 1px solid #f3f4f6;
+        
+                    &:last-child {
+                        border-bottom: none;
+                    }
+                }
+            }
+
+        a {
+            text-decoration: none;
+            color: variables.$text-main;
+            font-weight: 700;
+            font-size: 0.875rem;
+            transition: color 0.3s;
+
+            &:hover {
+                color: variables.$primary;
+            }
+        }
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    &__btn {
+        background-color: variables.$primary;
+        color: white;
+        padding: 0.625rem 1.5rem;
+        border-radius: 0.5rem;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.2s;
+
+        &:hover {
+            background-color: variables.$primary-dark;
+            transform: scale(1.05);
+        }
+
+        @include variables.mobile {
+            display: none;
+        }
+    }
+
+    &__menu-icon {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+
+        @include variables.mobile {
+            display: block;
+        }
+    }
+}

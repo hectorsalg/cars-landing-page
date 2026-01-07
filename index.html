@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Carros - Disney Pixar</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <link rel="stylesheet" href="./dist/css/main.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="#hero-section"><img src="./dist/images/logo.png" alt="Logo Carros"></a>
+            </div>
+            <nav class="header__nav">
+                <a href="#characters-section">Personagens</a>
+                <a href="#city-section">Cidade</a>
+                <a href="#shop-section">Loja</a>
+            </nav>
+            <div class="header__actions">
+                <button class="header__btn">Assistir agora</button>
+                <button class="header__menu-icon">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+        <div class="hero__bg"></div>
+        <div class="hero__content">
+            <span class="hero__tag">Disney•Pixar</span>
+            <h1 class="hero__title">KA-CHOW!</h1>
+            <p class="hero__text">
+                Ligue os motores! Junte-se a Relâmpago McQueen na aventura de uma vida em Radiator Springs.
+            </p>
+            <div class="hero__buttons">
+                <button class="btn-primary">
+                    <span class="material-symbols-outlined">play_circle</span>
+                    Assistir no Disney+
+                </button>
+                <button class="btn-outline">Ver trailer</button>
+            </div>
+        </div>
+        <div class="hero__divider"></div>
+    </section>
+
+    <section class="characters" id="characters-section">
+        <div class="characters__container">
+            <div class="characters__header">
+                <div>
+                    <h2>Conheça os corredores</h2>
+                    <div class="bar"></div>
+                </div>
+                <a href="#">
+                    Ver todos os personagens <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+
+            <div class="characters__list">
+                <div class="character-card">
+                    <div class="character-card__bg" style='background-image: url("/dist/images/mcqueen.png");'></div>
+                    <div class="character-card__overlay"></div>
+                    <div class="character-card__info">
+                        <h3>Relâmpago McQueen</h3>
+                        <p>"Velocidade. Eu sou a velocidade."</p>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-card__bg" style='background-image: url("dist/images/mater.png");'></div>
+                    <div class="character-card__overlay"></div>
+                    <div class="character-card__info">
+                        <h3>Mate</h3>
+                        <p>"Como um bom vizinho!"</p>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-card__bg" style='background-image: url("dist/images/doc-hudson.png");'></div>
+                    <div class="character-card__overlay"></div>
+                    <div class="character-card__info">
+                        <h3>Doc Hudson</h3>
+                        <p>O Fabuloso Hudson Hornet.</p>
+                    </div>
+                </div>
+                <div class="character-card">
+                    <div class="character-card__bg" style='background-image: url("dist/images/sally.png");'></div>
+                    <div class="character-card__overlay"></div>
+                    <div class="character-card__info">
+                        <h3>Sally Carrera</h3>
+                        <p>O coração da cidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="city-synopsis" id="city-section">
+        <div class="city-synopsis__container">
+            <div class="city-synopsis__content">
+                <div class="location">
+                    <span class="material-symbols-outlined">map</span>
+                    <span>Radiator Springs</span>
+                </div>
+                <h2>A vida é sobre a jornada, não sobre a linha de chegada.</h2>
+                <p>
+                    Preso em uma cidade esquecida na Rota 66, o novato Relâmpago McQueen conhece um grupo excêntrico de personagens que o ajudam a descobrir que existe muito mais na vida do que troféus e fama.
+                </p>
+                <button>
+                    <span>Ler sinopse completa</span>
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+            </div>
+            <div class="city-synopsis__image">
+                <div class="img-wrapper">
+                    <div class="bg-img" style='background-image: url("dist/images/radiator-springs.png");'></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="shop-section">
+        <div class="products__container">
+            <div class="products__header">
+                <h2>Leve a corrida para casa</h2>
+                <p>Prepare-se com os mais recentes produtos oficiais, brinquedos e roupas.</p>
+            </div>
+            <div class="products__grid">
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="img" style='background-image: url("dist/images/car-toy.png");'></div>
+                        <span class="badge">Novo</span>
+                    </div>
+                    <h3>McQueen Die-Cast</h3>
+                    <div class="product-card__footer">
+                        <span class="cat">Brinquedos</span>
+                        <span class="price">R$19.90</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="img" style='background-image: url("dist/images/piston-cup-toy.png");'></div>
+                    </div>
+                    <h3>Réplica da Copa Pistão</h3>
+                    <div class="product-card__footer">
+                        <span class="cat">Colecionáveis</span>
+                        <span class="price">R$49.90</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="img" style='background-image: url("dist/images/tshirt.png");'></div>
+                    </div>
+                    <h3>Camiseta Pit Crew</h3>
+                    <div class="product-card__footer">
+                        <span class="cat">Vestuário</span>
+                        <span class="price">R$24.90</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="img" style='background-image: url("dist/images/cap.png");'></div>
+                    </div>
+                    <h3>Boné Rust-eze</h3>
+                    <div class="product-card__footer">
+                        <span class="cat">Acessórios</span>
+                        <span class="price">R$29.90</span>
+                    </div>
+                </div>
+            </div>
+            <div class="products__action">
+                <button>Ver todos os produtos</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <div class="logo">
+                        <img src="./dist/images/logo.png" alt="Logo Carros">
+                    </div>
+                    <p>Ka-Chow! Viva o mundo de Carros. Assista aos filmes, conheça os personagens e entre na corrida.</p>
+                </div>
+                <div class="footer__links">
+                    <div>
+                        <h4>Explorar</h4>
+                        <a href="#">Filmes</a>
+                        <a href="#">Séries de TV</a>
+                        <a href="#">Personagens</a>
+                    </div>
+                    <div>
+                        <h4>Loja</h4>
+                        <a href="#">Brinquedos</a>
+                        <a href="#">Vestuário</a>
+                        <a href="#">Promoções</a>
+                    </div>
+                    <div>
+                        <h4>Suporte</h4>
+                        <a href="#">Central de ajuda</a>
+                        <a href="#">Termos</a>
+                        <a href="#">Privacidade</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Disney/Pixar. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./dist/js/main.js"></script>
+</body>
+</html>

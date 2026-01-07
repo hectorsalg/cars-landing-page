@@ -1,0 +1,29 @@
+@use 'variables';
+@use 'header';
+@use 'hero';
+@use 'characters';
+@use 'city';
+@use 'products';
+@use 'footer';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body {
+    font-family: variables.$font-display;
+    background-color: variables.$bg-light;
+    color: variables.$text-main;
+    overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
